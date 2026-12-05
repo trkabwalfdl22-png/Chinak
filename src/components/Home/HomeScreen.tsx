@@ -226,7 +226,7 @@ export const HomeScreen: React.FC<{
               <div className="flex items-center gap-3.5 sm:gap-4">
                 <div className="w-16 h-16 sm:w-20 sm:h-20 rounded-2xl overflow-hidden border-2 border-black shadow-md shrink-0 bg-black">
                   <img
-                    src="/assets/aistudio/file_00000000340482308f8b5d25bc35519b_fbf16ba5.png"
+                    src={`${import.meta.env.BASE_URL}assets/aistudio/file_00000000340482308f8b5d25bc35519b_fbf16ba5.png`}
                     alt="لوگوی رسمی برنامه چینک"
                     className="w-full h-full object-cover"
                   />

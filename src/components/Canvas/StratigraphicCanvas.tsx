@@ -2696,7 +2696,7 @@ export const StratigraphicCanvas: React.FC<{
                   <button
                     onClick={() =>
                       setReferenceImage({
-                        url: '/assets/aistudio/IMG_20261022_232158_411_b3caadf0.jpg',
+                        url: `${import.meta.env.BASE_URL}assets/aistudio/IMG_20261022_232158_411_b3caadf0.jpg`,
                         name: isFa ? 'تصویر مرجع ۱ (ستون دلیچای)' : 'Ref Image 1 (Dalichai Column)',
                         opacity: 1,
                         mode: 'side_by_side'
@@ -2709,7 +2709,7 @@ export const StratigraphicCanvas: React.FC<{
                   <button
                     onClick={() =>
                       setReferenceImage({
-                        url: '/assets/aistudio/IMG_20261022_232202_549_f3dd9319.jpg',
+                        url: `${import.meta.env.BASE_URL}assets/aistudio/IMG_20261022_232202_549_f3dd9319.jpg`,
                         name: isFa ? 'تصویر مرجع ۲ (چارت فسیلی)' : 'Ref Image 2 (Biostrat Chart)',
                         opacity: 1,
                         mode: 'side_by_side'

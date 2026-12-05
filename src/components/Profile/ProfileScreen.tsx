@@ -187,7 +187,7 @@ export const ProfileScreen: React.FC = () => {
             <div className="flex flex-col items-center gap-2 shrink-0 mx-auto md:mx-0">
               <div className="w-28 h-28 sm:w-32 sm:h-32 rounded-3xl overflow-hidden border-2 border-black shadow-md bg-black">
                 <img
-                  src="/assets/aistudio/file_00000000340482308f8b5d25bc35519b_fbf16ba5.png"
+                  src={`${import.meta.env.BASE_URL}assets/aistudio/file_00000000340482308f8b5d25bc35519b_fbf16ba5.png`}
                   alt="لوگوی رسمی چینک"
                   className="w-full h-full object-cover"
                 />

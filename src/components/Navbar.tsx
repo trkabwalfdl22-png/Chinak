@@ -94,7 +94,7 @@ export const Navbar: React.FC<{
         >
           <div className="w-8 h-8 sm:w-9 sm:h-9 rounded-xl overflow-hidden border border-black/20 shadow-sm ring-1 ring-black/5 shrink-0 bg-black flex items-center justify-center group-hover:scale-105 transition-transform">
             <img
-              src="/assets/aistudio/file_00000000340482308f8b5d25bc35519b_fbf16ba5.png"
+              src={`${import.meta.env.BASE_URL}assets/aistudio/file_00000000340482308f8b5d25bc35519b_fbf16ba5.png`}
               alt="چینک"
               className="w-full h-full object-cover"
             />
