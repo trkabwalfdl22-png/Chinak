@@ -1,0 +1,8 @@
+{
+  "name": "Remix چینک",
+  "description": "Professional offline vector graphic designer for stratigraphic logs, lithological columns, biostratigraphic range charts, and geological correlations.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

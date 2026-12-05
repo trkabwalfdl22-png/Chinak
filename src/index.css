@@ -1,0 +1,316 @@
+@import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:ital,wght@0,400;0,500;0,600;0,700;0,800;1,400;1,600&family=Vazirmatn:wght@300;400;500;600;700;800;900&family=JetBrains+Mono:wght@400;500;600;700&display=swap');
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    font-family: 'Vazirmatn', 'Plus Jakarta Sans', system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+    font-size: 15px;
+    line-height: 1.55;
+    color-scheme: light;
+    -webkit-tap-highlight-color: transparent;
+
+    /* STRATI Official Exquisite Black & White Monochrome Design Tokens */
+    --strati-primary: #090A0F;
+    --strati-primary-hover: #18181B;
+    --strati-primary-pressed: #27272A;
+
+    --strati-bg-main: #F8FAFC;
+    --strati-bg-card: #FFFFFF;
+    --strati-bg-secondary: #F1F5F9;
+    --strati-bg-selected: #E2E8F0;
+    --strati-bg-dark: #090A0F;
+    --strati-bg-dark-card: #12141A;
+
+    --strati-text-primary: #090A0F;
+    --strati-text-secondary: #334155;
+    --strati-text-muted: #64748B;
+    --strati-text-inverse: #FFFFFF;
+
+    --strati-border: #E2E8F0;
+    --strati-border-dark: #090A0F;
+    --strati-border-medium: #CBD5E1;
+    --strati-divider: #F1F5F9;
+
+    --strati-success: #10B981;
+    --strati-warning: #D97706;
+    --strati-error: #DC2626;
+    --strati-info: #0284C7;
+  }
+
+  html.dark {
+    color-scheme: dark;
+
+    /* STRATI Black & White - Dark Mode Variant */
+    --strati-bg-main: #090A0F;
+    --strati-bg-card: #12141A;
+    --strati-bg-secondary: #1E2028;
+    --strati-bg-selected: #2A2D38;
+
+    --strati-text-primary: #FFFFFF;
+    --strati-text-secondary: #E2E8F0;
+    --strati-text-muted: #94A3B8;
+    --strati-text-inverse: #090A0F;
+
+    --strati-border: #2A2E39;
+    --strati-divider: #1E222D;
+
+    --strati-primary: #FFFFFF;
+    --strati-primary-hover: #F1F5F9;
+    --strati-primary-pressed: #E2E8F0;
+  }
+
+  body {
+    background-color: var(--strati-bg-main);
+    color: var(--strati-text-primary);
+    overflow-x: hidden;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    text-rendering: optimizeLegibility;
+    font-feature-settings: 'cv02', 'cv03', 'cv04', 'cv11';
+  }
+
+  /* Beautiful Persian Typography & Text Clarity Enhancements */
+  h1, h2, h3, h4, h5, h6 {
+    font-family: 'Vazirmatn', 'Plus Jakarta Sans', sans-serif;
+    font-weight: 800;
+    color: var(--strati-text-primary);
+    letter-spacing: -0.015em;
+  }
+
+  p, span, label, button, input, select, textarea {
+    font-family: 'Vazirmatn', 'Plus Jakarta Sans', sans-serif;
+  }
+
+  /* Ensure numbers, coordinates, and scientific binomials render cleanly in RTL */
+  .ltr-num {
+    direction: ltr;
+    unicode-bidi: isolate;
+    display: inline-block;
+    font-family: 'JetBrains Mono', 'Plus Jakarta Sans', monospace;
+    font-variant-numeric: tabular-nums;
+  }
+
+  input[type="number"],
+  .font-mono {
+    direction: ltr;
+    unicode-bidi: isolate;
+    font-family: 'JetBrains Mono', 'Plus Jakarta Sans', monospace;
+    font-variant-numeric: tabular-nums;
+  }
+}
+
+/* ==========================================================================
+   STRATI Exquisite Black & White Professional Modern Design Overrides
+   Transforms green/teal/navy palettes into an elegant, high-contrast
+   monochrome architecture with deep black accents, crisp white surfaces,
+   and crystal-clear typography.
+   ========================================================================== */
+
+/* Main Canvas & Page Backgrounds */
+.bg-slate-950,
+.bg-slate-950\/90,
+.bg-slate-950\/85,
+.bg-slate-950\/80,
+.bg-slate-950\/75,
+.bg-slate-950\/70,
+.bg-slate-950\/60,
+.bg-slate-950\/50,
+.bg-\[\#F5F8F6\],
+.bg-\[\#EAF2ED\],
+.bg-\[\#E0EEE5\] {
+  background-color: var(--strati-bg-main) !important;
+}
+
+/* Primary Card & Surface Backgrounds */
+.bg-white {
+  background-color: var(--strati-bg-card) !important;
+}
+
+.bg-slate-900,
+.bg-slate-900\/98,
+.bg-slate-900\/95,
+.bg-slate-900\/90,
+.bg-slate-900\/85,
+.bg-slate-900\/80 {
+  background-color: var(--strati-bg-card) !important;
+}
+
+/* Secondary & Muted Surfaces */
+.bg-slate-800,
+.bg-slate-800\/90,
+.bg-slate-800\/80,
+.bg-slate-800\/60,
+.bg-slate-800\/50,
+.bg-slate-100,
+.bg-slate-50 {
+  background-color: var(--strati-bg-secondary) !important;
+}
+
+/* Hover & Selected States */
+.hover\:bg-slate-800:hover,
+.hover\:bg-slate-700:hover,
+.hover\:bg-slate-100:hover,
+.hover\:bg-slate-100\/80:hover {
+  background-color: var(--strati-bg-selected) !important;
+}
+
+/* Borders & Separators */
+.border-slate-800,
+.border-slate-800\/90,
+.border-slate-800\/80,
+.border-slate-700,
+.border-slate-700\/80,
+.border-slate-200,
+.border-slate-300,
+.border-\[\#D7E2DA\],
+.border-\[\#E6ECE8\] {
+  border-color: var(--strati-border) !important;
+}
+
+/* Crystal-Clear High-Contrast Typography */
+.text-slate-900,
+.text-slate-800,
+.text-slate-100,
+.text-slate-200,
+.text-\[\#17251D\],
+.text-\[\#1F2A24\] {
+  color: var(--strati-text-primary) !important;
+  font-weight: 600;
+}
+
+.text-slate-700,
+.text-slate-600,
+.text-slate-300,
+.text-\[\#46564C\],
+.text-\[\#4E5D55\] {
+  color: var(--strati-text-secondary) !important;
+  font-weight: 500;
+}
+
+.text-slate-500,
+.text-slate-400,
+.text-\[\#5F7065\],
+.text-\[\#74827B\] {
+  color: var(--strati-text-muted) !important;
+}
+
+/* Standardized Solid Black Primary Buttons (Exquisite High Contrast) */
+.bg-emerald-600,
+.bg-emerald-700,
+.bg-emerald-800,
+.bg-\[\#276749\],
+.bg-\[\#20543B\],
+.bg-\[\#19452F\] {
+  background-color: var(--strati-primary) !important;
+  color: #FFFFFF !important;
+  border-color: var(--strati-primary) !important;
+}
+
+.bg-emerald-600:hover,
+.bg-emerald-700:hover,
+.bg-\[\#276749\]:hover,
+.hover\:bg-emerald-500:hover,
+.hover\:bg-emerald-600:hover,
+.hover\:bg-\[\#20543B\]:hover {
+  background-color: var(--strati-primary-hover) !important;
+  border-color: var(--strati-primary-hover) !important;
+}
+
+.bg-emerald-600:active,
+.bg-emerald-700:active,
+.bg-\[\#276749\]:active {
+  background-color: var(--strati-primary-pressed) !important;
+  border-color: var(--strati-primary-pressed) !important;
+}
+
+/* Replace Green / Purple / Indigo Accent Buttons with Clean Black & White */
+.bg-emerald-50,
+.bg-emerald-100,
+.bg-emerald-100\/80,
+.bg-emerald-100\/90,
+.bg-emerald-950,
+.bg-emerald-950\/40,
+.bg-indigo-600\/25,
+.bg-sky-600\/25,
+.bg-purple-600\/20,
+.bg-teal-600\/20,
+.bg-amber-600\/20,
+.bg-emerald-600\/20 {
+  background-color: var(--strati-bg-secondary) !important;
+  color: var(--strati-text-primary) !important;
+  border-color: var(--strati-border) !important;
+}
+
+.bg-emerald-50:hover,
+.bg-emerald-100:hover,
+.bg-indigo-600\/25:hover,
+.bg-sky-600\/25:hover {
+  background-color: var(--strati-bg-selected) !important;
+  color: var(--strati-text-primary) !important;
+}
+
+/* Accent Icons and Texts -> Deep Black / Crisp Carbon */
+.text-emerald-600,
+.text-emerald-700,
+.text-emerald-800,
+.text-emerald-900,
+.text-emerald-400,
+.text-emerald-300,
+.text-emerald-500,
+.text-\[\#276749\] {
+  color: var(--strati-text-primary) !important;
+}
+
+/* Inputs, Selects & Textareas - Crisp White with Sharp Dark Focus Ring */
+input:not([type="checkbox"]):not([type="radio"]):not([type="color"]):not([type="range"]),
+select,
+textarea {
+  background-color: var(--strati-bg-card) !important;
+  color: var(--strati-text-primary) !important;
+  border-color: var(--strati-border-medium) !important;
+  font-weight: 600 !important;
+  font-family: 'Vazirmatn', 'Plus Jakarta Sans', sans-serif !important;
+  transition: border-color 0.15s ease, box-shadow 0.15s ease;
+}
+
+input:focus:not([type="checkbox"]):not([type="radio"]),
+select:focus,
+textarea:focus {
+  border-color: var(--strati-border-dark) !important;
+  box-shadow: 0 0 0 2px rgba(9, 10, 15, 0.15) !important;
+  outline: none !important;
+}
+
+/* Destructive Action Buttons (Restrained Red) */
+.text-rose-600,
+.text-rose-700,
+.text-red-600,
+.text-red-700,
+.text-red-400 {
+  color: var(--strati-error) !important;
+}
+
+.bg-red-600,
+.bg-rose-600 {
+  background-color: var(--strati-error) !important;
+  color: #FFFFFF !important;
+}
+
+/* Sleek Minimalist Scrollbars */
+::-webkit-scrollbar {
+  width: 7px;
+  height: 7px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--strati-bg-main);
+}
+
+::-webkit-scrollbar-thumb {
+  background: #CBD5E1;
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #64748B;
+}
